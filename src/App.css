@@ -1,0 +1,29 @@
+.container {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(20,20,30,0.06);
+  width: 380px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 16px 0;
+  font-size: 1.4rem;
+}
+
+.botoes {
+  margin-top: 16px;
+}
+
+.mensagem {
+  margin-top: 14px;
+  font-weight: 600;
+  color: #2d8a3e;
+}
+
+.rodape {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  color: #666;
+}
